@@ -10,3 +10,14 @@
 | [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | [e12621d6a3bdc8ef2def65d467bcf0590cbf761a](https://github.com/aipoch/medical-research-skills/commit/e12621d6a3bdc8ef2def65d467bcf0590cbf761a) | [该 SHA 下根目录 MIT](https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE)。具体目录、模板、脚本及依赖的许可需随入选文件逐项核对。 | Evidence Insights 的[生物医学检索式设计](https://github.com/aipoch/medical-research-skills/tree/main/awesome-med-research-skills/Evidence%20Insight/biomedical-search-strategy-builder)和筛选适合优先对照。固定 SHA 的该技能正文未取到。方案设计、统计分析及写作可按任务需要复核，首版把队列重叠、效应量口径和证据定位作为必填核验项。 |
 
 首版融合的是工作流思路，本项目的技能正文、表格字段和试跑均单独编写。直接复用的上游文件为零。今后纳入上游文件时，在本页记录仓库、完整 SHA、文件路径、适用许可、修改内容和随附声明。对 CC BY-NC 内容的使用范围及第三方条款各自核对，避免用项目级许可覆盖其原有条件。
+
+## v0.2.0 新增技能的来源对应
+
+以下技能均为独立编写，功能定位参考了上游目录分类，未复制上游文件内容。
+
+| 本项目技能 | 上游对应 | 说明 |
+| --- | --- | --- |
+| literature-search-strategy | aipoch Evidence Insights 的 Biomedical Search Strategy Builder；K-Dense database-lookup（MIT） | 借鉴概念组拆分、MeSH 与字段限定、多库改写和检索记录的思路 |
+| epi-methods-audit | aipoch Protocol Design / Risk of bias 分类；Imbad0202 academic-paper-reviewer（CC BY-NC） | 聚焦流行病学设计的混杂、偏倚与统计报告核对 |
+| manuscript-drafting | aipoch Academic Writing 分类；Imbad0202 academic-paper 管线（CC BY-NC） | 采用报告规范驱动的分段写作与证据边界要求 |
+| peer-review-response | aipoch Peer review preparation 分类；Imbad0202 全流程编排（CC BY-NC） | 采用意见-回复-修改位置三方对应的组织方式 |
