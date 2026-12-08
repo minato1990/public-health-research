@@ -34,7 +34,6 @@ description: 论文写作、润色与返修回复的个人工作流。用于中�
 | 起草与重构 | nature-writing | 论证主线组织 |
 | 语言润色 | nature-polishing | 保留事实与证据边界 |
 | 返修信与逐点回复 | nature-response | 完整返修工作流 |
-| 模拟审稿 | nature-reviewer | 投稿前自审 |
 | 引文核对 | nature-ref-verifier | 多源交叉验证 |
 | Word 排版输出 | nature-paper2word | 期刊与学位论文规范 docx |
 | 全流程编排参考 | Imbad0202 academic-paper 管线（CC BY-NC） | 借鉴编排并署名，不复制内容 |

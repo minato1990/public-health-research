@@ -16,6 +16,10 @@
 
 v0.3.0 将首版五个技能合并重构为 literature-review、statistics、paper-coding 三大模块。模块记录个人习惯与经验作为骨架，各模块 SKILL.md 的"调用上游"表给出按任务扬长避短调用上游技能的路由。OpenClaw-Medical-Skills 许可未核实，仅作候选目录参考；Imbad0202 为 CC BY-NC，仅借鉴编排思路并署名；K-Dense 逐技能核对 license 字段；nature-skills 为 Apache-2.0，本机安装完整副本直接调用。
 
+## v0.4.0 新增 peer-review 模块
+
+v0.4.0 新增 peer-review 模块，收录 SCI 期刊审稿工作流的个人规则（证据锚点、"未报告"与"未实施"区分、大修与拒稿写法、修回逐条对照、系统建议与严重度一致）。完整基准保存在本地 `~/Documents/Codex/Review/SCI_REVIEW_WORKFLOW.md`，模块内注明可获得时先读取。作者侧返修仍归 paper-coding，审稿人侧意见归本模块。
+
 ## v0.2.0 新增技能的来源对应
 
 以下技能均为独立编写，功能定位参考了上游目录分类，未复制上游文件内容。

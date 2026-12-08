@@ -9,6 +9,7 @@
 | [literature-review](skills/literature-review/SKILL.md) | 检索策略、筛选、证据表、综合 | 可复现检索记录、研究级证据表、未报告边界 | nature-academic-search、K-Dense database-lookup、aipoch 检索策略 |
 | [statistics](skills/statistics/SKILL.md) | 方法审查与统计核对 | 混杂偏倚核对、效应量口径、审稿意见表述 | nature-statistics、K-Dense 统计技能、aipoch 偏倚量表 |
 | [paper-coding](skills/paper-coding/SKILL.md) | 写作、润色、返修 | 保留主线、直接替换文本、逐点回复 | nature-writing/polishing/response/paper2word、Imbad0202 管线、aipoch 写作类目 |
+| [peer-review](skills/peer-review/SKILL.md) | 正式审稿（初审、修回、系统字段） | 证据锚点、严重度与建议一致、大修与拒稿写法 | nature-reviewer、K-Dense peer-review、Imbad0202 reviewer |
 
 ## 设计原则
 
