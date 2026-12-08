@@ -1,4 +1,4 @@
-# 科研协作 Skills
+# Public Health Research Skills
 
 面向医学、公共卫生和流行病学的个人科研工作流。三大模块记录个人的习惯与经验，按任务扬长避短地调用 [nature-skills](https://github.com/Yuan1z0825/nature-skills)、[academic-research-skills](https://github.com/Imbad0202/academic-research-skills)、[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)、[medical-research-skills](https://github.com/aipoch/medical-research-skills) 等上游技能完成研究。
 

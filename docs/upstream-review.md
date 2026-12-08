@@ -28,6 +28,10 @@ v0.5.0 将作者侧返修回复从 paper-coding 并入 peer-review，审稿人�
 
 v0.6.0 将路由所需的 6 个上游技能安装到本机 `~/.codex/skills`：K-Dense 的 database-lookup、statistical-analysis、statistical-power、statsmodels（BSD-3-Clause）、scikit-survival，以及 aipoch 的 biomedical-search-strategy-builder。各模块路由表标注"本机已装 / 未安装"状态，并在个人规则中加入可用性检查：调用上游技能前确认其存在于本机技能目录，未安装时如实说明并按模块自身流程执行。K-Dense 的 peer-review 与本仓库模块同名，暂不安装，需要调用时先解决命名冲突。
 
+## v0.7.0 项目更名
+
+v0.7.0 项目更名为 Public Health Research，README 标题同步更新。GitHub 仓库重命名在网页端操作，本地 remote 地址随后更新。aipoch 上游仓库名 `medical-research-skills` 保持不变，本文中该名称均指上游。
+
 ## v0.2.0 新增技能的来源对应
 
 以下技能均为独立编写，功能定位参考了上游目录分类，未复制上游文件内容。
