@@ -10,6 +10,7 @@ description: 流行病学与医学研究的统计方法审查和数据分析调�
 - 效应量完整呈现为准：增量、参照组和区间成组出现；仅因报告 P 值而要求置信区间不构成合理意见。
 - 区分"未报告"与"未执行"；依赖未提供材料（方案、统计计划、补充材料）的问题标注核验限制。
 - 意见表述分场景：拒稿取向陈述问题及其对结论可信度的后果，不给作者布置任务；修改取向给出可执行的核对项。
+- 调用上游技能前确认其已安装（如 `~/.codex/skills/<名称>/SKILL.md` 存在）。未安装时如实说明并按模块自身流程执行，不把未安装技能当作可用工具。
 
 ## 工作流
 
@@ -22,8 +23,8 @@ description: 流行病学与医学研究的统计方法审查和数据分析调�
 
 | 任务 | 首选 | 说明 |
 | --- | --- | --- |
-| 统计报告审计 | nature-statistics | 实验单位、重复、不确定性、图注统计 |
-| 检验与功效 | K-Dense statistical-analysis / statistical-power | MIT，逐技能核对 license 字段 |
-| 建模与生存分析 | K-Dense statsmodels / scikit-survival | 依赖较重，按需建独立环境 |
-| 偏倚风险量表 | aipoch ROB2 / NOS / QUADAS-2 / PROBAST 思路 | 按研究设计选择量表 |
-| Meta 分析图形 | aipoch meta-analysis pipeline 思路 | 森林图、漏斗图、ROB 图 |
+| 统计报告审计 | nature-statistics（本机已装） | 实验单位、重复、不确定性、图注统计 |
+| 检验与功效 | statistical-analysis / statistical-power（本机已装，源自 K-Dense，MIT） | 检验选择与功效计算 |
+| 建模与生存分析 | statsmodels / scikit-survival（本机已装，源自 K-Dense；statsmodels 为 BSD-3-Clause） | 依赖较重，按需建独立环境 |
+| 偏倚风险量表 | aipoch ROB2 / NOS / QUADAS-2 / PROBAST（未安装，类目参考） | 按研究设计选择量表 |
+| Meta 分析图形 | aipoch meta-analysis pipeline（未安装，类目参考） | 森林图、漏斗图、ROB 图 |

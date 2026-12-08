@@ -11,6 +11,7 @@ description: 文献检索、筛选、证据提取与综述综合的个人工作�
 - 检索可复现。记录来源、运行日期、完整检索式和返回量；检索式改动保留旧版本并注明原因。
 - 研究级管理。按 DOI、PMID 去重，识别同一队列的重叠报告并共用研究 ID。
 - 效应量成组保留。增量、模型、结局、时间窗与区间不拆散，不跨口径直接比较。
+- 调用上游技能前确认其已安装（如 `~/.codex/skills/<名称>/SKILL.md` 存在）。未安装时如实说明并按模块自身流程执行，不把未安装技能当作可用工具。
 
 ## 工作流
 
@@ -24,10 +25,10 @@ description: 文献检索、筛选、证据提取与综述综合的个人工作�
 | 任务 | 首选 | 说明 |
 | --- | --- | --- |
 | 实际文献检索 | nature-academic-search（本机已装） | 完整 MCP 工作流，覆盖 PubMed、CrossRef、arXiv 等 |
-| 检索式与多库扩展 | aipoch biomedical-search-strategy-builder 思路 | 概念组拆分与字段限定 |
-| 数据库选择与溯源 | K-Dense database-lookup（MIT） | 权威库选择、分页与 provenance |
-| 大规模深研编排 | Imbad0202 deep-research 思路（CC BY-NC） | 仅借鉴编排并署名，不复制内容 |
-| 单篇精读 | nature-paper-card / nature-paper-xray | 结构化精读与证据链拆解 |
-| 引文核对 | nature-ref-verifier | 逐字段多源交叉验证 |
+| 检索式与多库扩展 | biomedical-search-strategy-builder（本机已装，源自 aipoch，MIT） | 概念组拆分与字段限定 |
+| 数据库选择与溯源 | database-lookup（本机已装，源自 K-Dense，MIT） | 权威库选择、分页与 provenance |
+| 大规模深研编排 | Imbad0202 deep-research（未安装，CC BY-NC） | 仅借鉴编排并署名，不复制内容 |
+| 单篇精读 | nature-paper-card / nature-paper-xray（本机已装） | 结构化精读与证据链拆解 |
+| 引文核对 | nature-ref-verifier（本机已装） | 逐字段多源交叉验证 |
 
 OpenClaw-Medical-Skills 许可未核实，只作候选目录参考，不复制其内容再发布。

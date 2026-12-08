@@ -24,6 +24,10 @@ v0.4.0 新增 peer-review 模块，收录 SCI 期刊审稿工作流的个人规�
 
 v0.5.0 将作者侧返修回复从 paper-coding 并入 peer-review，审稿人侧意见与作者侧逐点回复同处一个模块，便于修回轮次中对照使用。paper-coding 专注写作与润色。返修回复保留三方对应（意见、回复、修改位置）、回复与修改稿一致性、Qin Li 追踪署名等个人规则。
 
+## v0.6.0 路由落地与可用性检查
+
+v0.6.0 将路由所需的 6 个上游技能安装到本机 `~/.codex/skills`：K-Dense 的 database-lookup、statistical-analysis、statistical-power、statsmodels（BSD-3-Clause）、scikit-survival，以及 aipoch 的 biomedical-search-strategy-builder。各模块路由表标注"本机已装 / 未安装"状态，并在个人规则中加入可用性检查：调用上游技能前确认其存在于本机技能目录，未安装时如实说明并按模块自身流程执行。K-Dense 的 peer-review 与本仓库模块同名，暂不安装，需要调用时先解决命名冲突。
+
 ## v0.2.0 新增技能的来源对应
 
 以下技能均为独立编写，功能定位参考了上游目录分类，未复制上游文件内容。

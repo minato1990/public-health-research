@@ -13,6 +13,7 @@ description: SCI 期刊审稿与返修回复的工作流。审稿人侧用于初
 - 大修意见采用"定位—事实—影响—要求"。拒稿意见写到"影响"为止，合并为约 3–5 条关键问题，不用 should、please provide、the authors need to 等要求性措辞，不列补分析任务。
 - 系统建议与公开意见的严重度和可修复性一致。不给作者的正式意见中写期刊梯度、影响因子或分区。
 - 完整基准见 `~/Documents/Codex/Review/SCI_REVIEW_WORKFLOW.md`，可获得时先读取再执行本模块；两者冲突时以该文件和实际投稿系统材料为准。
+- 调用上游技能前确认其已安装（如 `~/.codex/skills/<名称>/SKILL.md` 存在）。未安装时如实说明并按模块自身流程执行，不把未安装技能当作可用工具。
 
 ## 工作流
 
@@ -43,6 +44,6 @@ description: SCI 期刊审稿与返修回复的工作流。审稿人侧用于初
 | --- | --- | --- |
 | 审稿框架 | nature-reviewer（本机已装） | 模拟审稿完整流程，覆盖意义、有效性和主要关切 |
 | 返修信与逐点回复 | nature-response（本机已装） | 完整返修工作流 |
-| 意见风格参考 | K-Dense peer-review | MIT，使用前核对 license 字段 |
-| 评审编排参考 | Imbad0202 academic-paper-reviewer（CC BY-NC） | 借鉴并署名，不复制内容 |
-| 作者侧返修准备 | aipoch Peer review preparation 类目 | 回复信、修改位置映射、语气打磨 |
+| 意见风格参考 | K-Dense peer-review（未安装，MIT） | 与本模块同名，调用前先解决命名冲突再安装 |
+| 评审编排参考 | Imbad0202 academic-paper-reviewer（未安装，CC BY-NC） | 借鉴并署名，不复制内容 |
+| 作者侧返修准备 | aipoch Peer review preparation 类目（未安装，类目参考） | 回复信、修改位置映射、语气打磨 |

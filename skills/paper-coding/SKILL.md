@@ -11,6 +11,7 @@ description: 论文写作与润色的个人工作流。用于中英文稿件的�
 - 循证美式学术英语，术语全文统一，结论与数据一致；没有对应数据的主张删除或降级。
 - 需要追踪改动时按要求使用 Qin Li 署名。
 - 交付前删除过程标记与占位符，未核实部分如实标注并提醒用户核对。
+- 调用上游技能前确认其已安装（如 `~/.codex/skills/<名称>/SKILL.md` 存在）。未安装时如实说明并按模块自身流程执行，不把未安装技能当作可用工具。
 
 ## 工作流
 
@@ -23,9 +24,9 @@ description: 论文写作与润色的个人工作流。用于中英文稿件的�
 
 | 任务 | 首选 | 说明 |
 | --- | --- | --- |
-| 起草与重构 | nature-writing | 论证主线组织 |
-| 语言润色 | nature-polishing | 保留事实与证据边界 |
-| 引文核对 | nature-ref-verifier | 多源交叉验证 |
-| Word 排版输出 | nature-paper2word | 期刊与学位论文规范 docx |
-| 全流程编排参考 | Imbad0202 academic-paper 管线（CC BY-NC） | 借鉴编排并署名，不复制内容 |
-| 报告规范核对 | aipoch Academic Writing 类目思路 | CONSORT、STROBE、PRISMA 与 claim 校准 |
+| 起草与重构 | nature-writing（本机已装） | 论证主线组织 |
+| 语言润色 | nature-polishing（本机已装） | 保留事实与证据边界 |
+| 引文核对 | nature-ref-verifier（本机已装） | 多源交叉验证 |
+| Word 排版输出 | nature-paper2word（本机已装） | 期刊与学位论文规范 docx |
+| 全流程编排参考 | Imbad0202 academic-paper 管线（未安装，CC BY-NC） | 借鉴编排并署名，不复制内容 |
+| 报告规范核对 | aipoch Academic Writing 类目（未安装，类目参考） | CONSORT、STROBE、PRISMA 与 claim 校准 |
