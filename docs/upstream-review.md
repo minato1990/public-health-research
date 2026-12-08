@@ -1,4 +1,4 @@
-# 四个上游仓库核对与取舍
+# 上游仓库核对与取舍
 
 核对日期为 2026-12-07。前三个 SHA 取自可访问的 GitHub 提交历史快照，可固定后续复核版本。下表的 README 及部分技能页来自 GitHub 默认分支展示，尚未逐文件与对应 SHA 比对。AIPOCH 的 SHA 来自 GitHub 连接器对 `main` 的查询。Imbad0202 和 AIPOCH 的根许可证已按所列 SHA 核对。
 
@@ -12,13 +12,17 @@
 
 首版融合的是工作流思路，本项目的技能正文、表格字段和试跑均单独编写。直接复用的上游文件为零。今后纳入上游文件时，在本页记录仓库、完整 SHA、文件路径、适用许可、修改内容和随附声明。对 CC BY-NC 内容的使用范围及第三方条款各自核对，避免用项目级许可覆盖其原有条件。
 
+## v0.3.0 重构为三大模块
+
+v0.3.0 将首版五个技能合并重构为 literature-review、statistics、paper-coding 三大模块。模块记录个人习惯与经验作为骨架，各模块 SKILL.md 的"调用上游"表给出按任务扬长避短调用上游技能的路由。OpenClaw-Medical-Skills 许可未核实，仅作候选目录参考；Imbad0202 为 CC BY-NC，仅借鉴编排思路并署名；K-Dense 逐技能核对 license 字段；nature-skills 为 Apache-2.0，本机安装完整副本直接调用。
+
 ## v0.2.0 新增技能的来源对应
 
 以下技能均为独立编写，功能定位参考了上游目录分类，未复制上游文件内容。
 
 | 本项目技能 | 上游对应 | 说明 |
 | --- | --- | --- |
-| literature-search-strategy | aipoch Evidence Insights 的 Biomedical Search Strategy Builder；K-Dense database-lookup（MIT） | 借鉴概念组拆分、MeSH 与字段限定、多库改写和检索记录的思路 |
-| epi-methods-audit | aipoch Protocol Design / Risk of bias 分类；Imbad0202 academic-paper-reviewer（CC BY-NC） | 聚焦流行病学设计的混杂、偏倚与统计报告核对 |
-| manuscript-drafting | aipoch Academic Writing 分类；Imbad0202 academic-paper 管线（CC BY-NC） | 采用报告规范驱动的分段写作与证据边界要求 |
-| peer-review-response | aipoch Peer review preparation 分类；Imbad0202 全流程编排（CC BY-NC） | 采用意见-回复-修改位置三方对应的组织方式 |
+| literature-search-strategy（已并入 literature-review） | aipoch Evidence Insights 的 Biomedical Search Strategy Builder；K-Dense database-lookup（MIT） | 借鉴概念组拆分、MeSH 与字段限定、多库改写和检索记录的思路 |
+| epi-methods-audit（已并入 statistics） | aipoch Protocol Design / Risk of bias 分类；Imbad0202 academic-paper-reviewer（CC BY-NC） | 聚焦流行病学设计的混杂、偏倚与统计报告核对 |
+| manuscript-drafting（已并入 paper-coding） | aipoch Academic Writing 分类；Imbad0202 academic-paper 管线（CC BY-NC） | 采用报告规范驱动的分段写作与证据边界要求 |
+| peer-review-response（已并入 paper-coding） | aipoch Peer review preparation 分类；Imbad0202 全流程编排（CC BY-NC） | 采用意见-回复-修改位置三方对应的组织方式 |

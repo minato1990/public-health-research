@@ -1,30 +1,24 @@
 # 科研协作 Skills
 
-面向医学、公共卫生和流行病学的科研工作流技能，覆盖从检索到返修的完整链条。
+面向医学、公共卫生和流行病学的个人科研工作流。三大模块记录个人的习惯与经验，按任务扬长避短地调用 [nature-skills](https://github.com/Yuan1z0825/nature-skills)、[academic-research-skills](https://github.com/Imbad0202/academic-research-skills)、[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)、[medical-research-skills](https://github.com/aipoch/medical-research-skills) 等上游技能完成研究。
 
-## 技能
+## 模块
 
-| 技能 | 用途 |
-| --- | --- |
-| [literature-search-strategy](skills/literature-search-strategy/SKILL.md) | 构建可复现的文献检索策略（PubMed Boolean/MeSH、多数据库扩展、预印本监测） |
-| [research-evidence-table](skills/research-evidence-table/SKILL.md) | 从研究问题到可追溯的原始研究证据表（筛选、效应量提取、核验层级） |
-| [epi-methods-audit](skills/epi-methods-audit/SKILL.md) | 流行病学方法审查（混杂与偏倚、暴露窗口、统计报告、审稿意见表述） |
-| [manuscript-drafting](skills/manuscript-drafting/SKILL.md) | 论文写作与重构（前言-方法-结果-讨论、报告规范、证据边界） |
-| [peer-review-response](skills/peer-review-response/SKILL.md) | 审稿意见逐点回复（返修信、修改位置对应、回复与修改稿一致性） |
+| 模块 | 覆盖 | 个人经验沉淀 | 主要调用的上游技能 |
+| --- | --- | --- | --- |
+| [literature-review](skills/literature-review/SKILL.md) | 检索策略、筛选、证据表、综合 | 可复现检索记录、研究级证据表、未报告边界 | nature-academic-search、K-Dense database-lookup、aipoch 检索策略 |
+| [statistics](skills/statistics/SKILL.md) | 方法审查与统计核对 | 混杂偏倚核对、效应量口径、审稿意见表述 | nature-statistics、K-Dense 统计技能、aipoch 偏倚量表 |
+| [paper-coding](skills/paper-coding/SKILL.md) | 写作、润色、返修 | 保留主线、直接替换文本、逐点回复 | nature-writing/polishing/response/paper2word、Imbad0202 管线、aipoch 写作类目 |
 
-## 使用
+## 设计原则
 
-在支持 `SKILL.md` 的研究助手中指定对应技能文件，并提供任务所需材料。检索新文献需要可用的文献数据库或搜索工具；审稿、写作和回复任务可直接处理用户提供的稿件与意见。
-
-示例请求："请用研究证据表技能，快速梳理中国单胎妊娠孕期 PM₂.₅ 暴露与早产的队列研究。记录检索式和筛选理由，保留效应量的暴露增量、95% CI 和出处。"
-
-## 来源
+- 个人习惯为骨架。三个模块固定个人的偏好与核对口径，不随上游变化。
+- 上游技能为工具。各模块的路由表给出何时调用哪个上游技能及其优势与限制，不重复收录重型实现。
+- 许可合规。Apache-2.0 与 MIT 内容复用时保留声明；CC BY-NC 仅借鉴思路并署名；许可未核实的仓库不复制其内容。
 
 ## 使用
 
-在支持 `SKILL.md` 的研究助手中，指定 `skills/research-evidence-table/SKILL.md` 并提供研究问题或论文链接。保留整个 `research-evidence-table` 目录，以便助手读取证据表字段说明。检索新文献时需要可用的文献数据库或搜索工具。整理已提供的材料可以直接开始。
-
-示例请求：“请用研究证据表技能，快速梳理中国单胎妊娠孕期 PM₂.₅ 暴露与早产的队列研究。记录检索式和筛选理由，保留效应量的暴露增量、95% CI 和出处。”
+在支持 `SKILL.md` 的研究助手中指定对应模块文件，并提供任务所需材料。检索新文献需要可用的文献数据库或搜索工具；审稿、写作和返修任务可直接处理用户提供的稿件与意见。
 
 ## 来源
 
